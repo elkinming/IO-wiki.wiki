@@ -2,7 +2,7 @@
 
 ### Disponibilidad
 * El Dashboard debe estar disponible el 95% de las veces.
-* La información de las plataformas externas se debe sincronizar en el Dashboard en menos de 5 minutos.
+* La nueva información que se genere en las plataformas externas se debe sincronizar en el Dashboard en menos de 5 minutos.
 
 ### Seguridad
-* Solo debe tener acceso al Dashboard el personal autorizado
+* Solo debe tener acceso al Dashboard el personal autorizado.
