@@ -9,3 +9,7 @@
 * [Vista Funcional](Vista-Funcional)
 * [Vista de Despliegue](Vista-Despliegue)
 * [Vista de Información](Vista-Informacion)
+
+# Listado de Actividades
+* [Listado de Actividades Epicas](Listado-Epicas)
+* [Listado Detallado de Actividades v1.0](Listado-HU)
