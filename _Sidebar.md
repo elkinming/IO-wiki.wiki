@@ -7,6 +7,7 @@
 # Modelos de Arquitectura
 * [Vista de Contexto](Vista-Contexto)
 * [Vista Funcional](Vista-Funcional)
+* [Vista Funcional V2](Vista-Funcional-V2)
 * [Vista de Despliegue](Vista-Despliegue)
 * [Vista de Información](Vista-Informacion)
 * [Vista de Información V2](Vista-Informacion-v2)
