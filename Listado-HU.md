@@ -2,18 +2,18 @@
 ## HU100 - Sincronización Salesforce (53h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
-| HU101: Experimentación servicio Pub / Sub de Salesforce | 4h |
-| HU102: Experimentación servicio REST API de Salesforce | 4h |
-| HU103: Setup del proyecto en Node JS | 1h |
-| HU104: Creación de las tablas de Workorder y Assigned_Personnel en la Base de datos de SQL Server | 2h |
-| HU105: Implementar lógica para el proceso de autenticación y obtención de tokens para interactuar con Salesforce | 8h |
-| HU106: Diseñar e implementar lógica para el proceso de sincronización inicial de datos para las tablas Workorder y Assigned_Personnel (REST API) | 8h |
-| HU107: Diseñar e implementar lógica para el proceso de sincronización automática para las tablas Workorder y Assigned Personnel (Pub/Sub) | 8h |
-| HU108: Implementar los endpoints de obtener estado, sincronización inicial, y sincronización automatica | 4h |
+| HU101: **(DONE)** Experimentación servicio Pub / Sub de Salesforce | 4h |
+| HU102: **(DONE)** Experimentación servicio REST API de Salesforce | 4h |
+| HU103: **(DONE)** Setup del proyecto en Node JS | 1h |
+| HU104: **(DONE)** Creación de las tablas de Workorder y Assigned_Personnel en la Base de datos de SQL Server | 2h |
+| HU105: **(DONE)** Implementar lógica para el proceso de autenticación y obtención de tokens para interactuar con Salesforce | 8h |
+| HU106: **(DONE)** Diseñar e implementar lógica para el proceso de sincronización inicial de datos para las tablas Workorder y Assigned_Personnel (REST API) | 8h |
+| HU107: **(DONE)** Diseñar e implementar lógica para el proceso de sincronización automática para las tablas Workorder y Assigned Personnel (Pub/Sub) | 8h |
+| HU108: **(DONE)** Implementar los endpoints de obtener estado, sincronización inicial, y sincronización automatica | 4h |
 | HU109: Implementar el Store Procedure para obtener la información combinada y configurar Power BI para mostrar la información del nuevo procedimiento | 4h |
 | HU110: Setup del proyecto en Angular | 1h |
 | HU111: Implementar estructura de la vista de monitoreo de Salesforce | 1h |
-| HU112: Realizar integración con endpoint de autenticación de Salesforce | 4h |
+| HU112: **(NOT NEEDED)** Realizar integración con endpoint de autenticación de Salesforce | 4h |
 | HU113: Realizar integración con endpoints de obtener estado, sincronización inicial, y sincronización automática | 4h |
 
 ## HU200 - Sincronización Quickbooks (28h)
