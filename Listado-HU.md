@@ -1,4 +1,4 @@
-# Listado Detallado de HU (Total: 125h)
+# Listado Detallado de HU (Total: 134h)
 ## HU100 - Sincronización Salesforce (53h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
@@ -10,24 +10,27 @@
 | HU106: **(DONE)** Diseñar e implementar lógica para el proceso de sincronización inicial de datos para las tablas Workorder y Assigned_Personnel (REST API) | 8h |
 | HU107: **(DONE)** Diseñar e implementar lógica para el proceso de sincronización automática para las tablas Workorder y Assigned Personnel (Pub/Sub) | 8h |
 | HU108: **(DONE)** Implementar los endpoints de obtener estado, sincronización inicial, y sincronización automatica | 4h |
-| HU109: Implementar el Store Procedure para obtener la información combinada y configurar Power BI para mostrar la información del nuevo procedimiento | 4h |
-| HU110: Setup del proyecto en Angular | 1h |
-| HU111: Implementar estructura de la vista de monitoreo de Salesforce | 1h |
+| HU109: **(DONE)** Implementar el Store Procedure para obtener la información combinada y configurar Power BI para mostrar la información del nuevo procedimiento | 4h |
+| HU110: **(DONE)** Setup del proyecto en Angular | 1h |
+| HU111: **(DONE)** Implementar estructura de la vista de monitoreo de Salesforce | 1h |
 | HU112: **(NOT NEEDED)** Realizar integración con endpoint de autenticación de Salesforce | 4h |
-| HU113: Realizar integración con endpoints de obtener estado, sincronización inicial, y sincronización automática | 4h |
+| HU113: **(DONE)** Realizar integración con endpoints de obtener estado, sincronización inicial, y sincronización automática | 4h |
 
-## HU200 - Sincronización Quickbooks (28h)
+## HU200 - Sincronización Quickbooks (37h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
-| HU201: Creación de tabla de Invoice en la base de datos | 1h |
-| HU202: Implementar lógica para la autenticación en Quickbooks | 4h |
-| HU203: Implementar lógica de sincronización inicial de datos | 4h |
-| HU204: Implementar lógica de sincronización automática de datos | 4h | 
+| HU201: **(DONE)** Creación de tabla de Invoice en la base de datos | 1h |
+| HU202: **(DONE)** Implementar lógica para la autenticación en Quickbooks | 4h |
+| HU203: Implementar lógica de sincronización inicial de datos de la tabla Invoice | 4h |
+| HU204: Implementar lógica de sincronización automática de datos de la tabla Invoice | 4h | 
 | HU205: Implementar los endpoints de obtener estado, sincronización inicial, y sincronización automatica | 4h | 
-| HU206: Modificar el Store procedure para agregar la información combinada de Invoice | 2h |
+| HU206: Modificar el Store procedure para agregar la información combinada de Invoice y Payment | 2h |
 | HU207: Implementar estructura de la vista de monitoreo de Quickbooks | 1h |
 | HU208: Realizar integración con endpoint de autenticación de Quickbooks | 4h |
 | HU209: Realizar integración con endpoints de obtener estado, sincronización inicial, y sincronización automática de Quickbooks | 4h |
+| HU210: Creación de tabla de Payment en la base de datos | 1h |
+| HU211: Implementar lógica de sincronización inicial de datos de la tabla Payment | 4h |
+| HU212: Implementar lógica de sincronización automática de datos de la tabla Payment | 4h |
 
 ## HU300 - Sincronización SOS (44h)
 | HU | Estimado de Tiempo (Horas)| 
