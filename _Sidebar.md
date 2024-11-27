@@ -11,6 +11,7 @@
 * [Vista de Despliegue](Vista-Despliegue)
 * [Vista de Información](Vista-Informacion)
 * [Vista de Información V2](Vista-Informacion-v2)
+* [Vista de Información V3](Vista-Informacion-v3)
 
 # Listado de Actividades
 * [Listado de Actividades Epicas](Listado-Epicas)
