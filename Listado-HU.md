@@ -21,16 +21,16 @@
 | ----- | :-----: |
 | HU201: **(DONE)** Creación de tabla de Invoice en la base de datos | 1h |
 | HU202: **(DONE)** Implementar lógica para la autenticación en Quickbooks | 4h |
-| HU203: Implementar lógica de sincronización inicial de datos de la tabla Invoice | 4h |
-| HU204: Implementar lógica de sincronización automática de datos de la tabla Invoice | 4h | 
-| HU205: Implementar los endpoints de obtener estado, sincronización inicial, y sincronización automatica | 4h | 
-| HU206: Modificar el Store procedure para agregar la información combinada de Invoice y Payment | 2h |
-| HU207: Implementar estructura de la vista de monitoreo de Quickbooks | 1h |
-| HU208: Realizar integración con endpoint de autenticación de Quickbooks | 4h |
-| HU209: Realizar integración con endpoints de obtener estado, sincronización inicial, y sincronización automática de Quickbooks | 4h |
-| HU210: Creación de tabla de Payment en la base de datos | 1h |
-| HU211: Implementar lógica de sincronización inicial de datos de la tabla Payment | 4h |
-| HU212: Implementar lógica de sincronización automática de datos de la tabla Payment | 4h |
+| HU203: **(DONE)** Implementar lógica de sincronización inicial de datos de la tabla Invoice | 4h |
+| HU204: **(DONE)** Implementar lógica de sincronización automática de datos de la tabla Invoice | 4h | 
+| HU205: **(DONE)** Implementar los endpoints de obtener estado, sincronización inicial, y sincronización automatica | 4h | 
+| HU206: **(DONE)** Modificar el Store procedure para agregar la información combinada de Invoice y Payment | 2h |
+| HU207: **(DONE)** Implementar estructura de la vista de monitoreo de Quickbooks | 1h |
+| HU208: **(DONE)** Realizar integración con endpoint de autenticación de Quickbooks | 4h |
+| HU209: **(DONE)** Realizar integración con endpoints de obtener estado, sincronización inicial, y sincronización automática de Quickbooks | 4h |
+| HU210: **(DONE)** Creación de tabla de Payment en la base de datos | 1h |
+| HU211: **(DONE)** Implementar lógica de sincronización inicial de datos de la tabla Payment | 4h |
+| HU212: **(DONE)** Implementar lógica de sincronización automática de datos de la tabla Payment | 4h |
 
 ## HU300 - Sincronización SOS (44h)
 | HU | Estimado de Tiempo (Horas)| 
