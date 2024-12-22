@@ -35,11 +35,11 @@
 ## HU300 - Sincronización SOS (44h)
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
-| HU301: Experimentación con el API de SOS Inventory | 4h |
-| HU302: Creación de tabla de Purchase_Order en la base de datos | 1h |
-| HU303: Implementar lógica para la autenticación en SOS Inventory | 8h |
-| HU304: Implementar lógica de sincronización inicial de datos | 8h |
-| HU305: Implementar lógica de sincronización automática de datos | 8h | 
+| HU301: **(DONE)** Experimentación con el API de SOS Inventory | 4h |
+| HU302: **(DONE)** Creación de tabla de Purchase_Order en la base de datos | 1h |
+| HU303: **(DONE)** Implementar lógica para la autenticación en SOS Inventory | 8h |
+| HU304: **(DONE)** Implementar lógica de sincronización inicial de datos | 8h |
+| HU305: **(DONE)** Implementar lógica de sincronización automática de datos | 8h | 
 | HU306: Implementar los endpoints de obtener estado, sincronización inicial, y sincronización automatica | 4h | 
 | HU307: Modificar el Store procedure para agregar la información combinada de Purchase_Order | 2h |
 | HU308: Implementar estructura de la vista de monitoreo de SOS Inventory | 1h |
