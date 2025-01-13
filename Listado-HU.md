@@ -40,8 +40,8 @@
 | HU303: **(DONE)** Implementar lógica para la autenticación en SOS Inventory | 8h |
 | HU304: **(DONE)** Implementar lógica de sincronización inicial de datos | 8h |
 | HU305: **(DONE)** Implementar lógica de sincronización automática de datos | 8h | 
-| HU306: Implementar los endpoints de obtener estado, sincronización inicial, y sincronización automatica | 4h | 
-| HU307: Modificar el Store procedure para agregar la información combinada de Purchase_Order | 2h |
-| HU308: Implementar estructura de la vista de monitoreo de SOS Inventory | 1h |
-| HU309: Realizar integración con endpoint de autenticación de SOS Inventory | 4h |
-| HU310: Realizar integración con endpoints de obtener estado, sincronización inicial, y sincronización automática de SOS Inventory | 4h |
+| HU306: **(DONE)** Implementar los endpoints de obtener estado, sincronización inicial, y sincronización automatica | 4h | 
+| HU307: **(DONE)** Modificar el Store procedure para agregar la información combinada de Purchase_Order | 2h |
+| HU308: **(DONE)** Implementar estructura de la vista de monitoreo de SOS Inventory | 1h |
+| HU309: **(DONE)** Realizar integración con endpoint de autenticación de SOS Inventory | 4h |
+| HU310: **(DONE)** Realizar integración con endpoints de obtener estado, sincronización inicial, y sincronización automática de SOS Inventory | 4h |
