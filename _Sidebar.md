@@ -16,3 +16,4 @@
 # Listado de Actividades
 * [Listado de Actividades Epicas](Listado-Epicas)
 * [Listado Detallado de Actividades v1.0](Listado-HU)
+* [Listado Detallado de Actividades v1.1](Listado-HU)
